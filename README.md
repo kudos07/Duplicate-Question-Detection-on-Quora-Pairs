@@ -1,6 +1,6 @@
 # ❓ Duplicate Question Detection on Quora Pairs (Baseline vs Siamese BiLSTM)
 
-This project builds a **duplicate question detection system** using the [Quora Question Pairs dataset](https://www.kaggle.com/competitions/quora-question-pairs). The goal is to determine whether two questions have the same meaning.
+This project builds a **duplicate question detection system** using the [Quora Question Pairs dataset](https://www.kaggle.com/datasets/quora/question-pairs-dataset/data). The goal is to determine whether two questions have the same meaning.
 
 We start with a **baseline model** using spaCy embeddings and Logistic Regression, and then develop a **Siamese BiLSTM neural network** with pretrained embeddings. The progression demonstrates how deep sequence models outperform shallow baselines on semantic similarity tasks.
 
