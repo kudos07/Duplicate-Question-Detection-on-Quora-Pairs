@@ -1,0 +1,11 @@
+{
+  "feature_names": [
+    "cosine",
+    "l1_mean",
+    "hadamard_mean",
+    "absdiff_mean",
+    "len_ratio",
+    "inv_len_ratio"
+  ],
+  "threshold": 0.5750000000000001
+}
